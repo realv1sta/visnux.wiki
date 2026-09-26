@@ -35,7 +35,7 @@ To install Visnux Linux, you need to have a USB Drive (Recommended 8GB) and flas
 
 using: BalenaEtcher, Rufus, Ventoy (or other tools to make your usb bootable)
 
-### **IMPORTANT!**: 
+**IMPORTANT!**: 
 Access the github README for the google drive link to install the iso
 
 ## 2.1 Booting into the iso
@@ -61,7 +61,7 @@ and you are good to go!
 
 ## 2.3 Partitioning the Disks
 In the Visnux installer, it does not have auto-partitioning, so you got to do it yourself..
-### IMPORTANT!:
+**IMPORTANT!**:
 Partition your disks according to your bios. Its REALLY important.
 
 ## 2.3.1 BIOS/Legacy Partitioning
