@@ -8,4 +8,7 @@
 ## 1.2 kitty configs
 > added kitty configs from beamyyl
 
+## 1.3 System info branding on KDE
+> Self-explanatory 
+
 more updates soon
