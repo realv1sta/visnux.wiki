@@ -1,5 +1,3 @@
-# UPDATES
-
 ## 1.0 Visnux Release
 
 > Visnux releasing, nothing much
