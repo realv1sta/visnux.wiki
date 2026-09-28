@@ -15,6 +15,7 @@ how to install Visnux Linux Properly!
 > 2.3 Partitioning the Disk
 
 > > 2.3.1 BIOS/Legacy Partitoning
+
 > > 2.3.2 UEFI Partitoning
 
 > 2.4 CD'ing into the repository and running the installer
