@@ -2,7 +2,7 @@
 
 ## What is it?
 
-Its a renamed pacman, same pacman things but custo
+Its a renamed pacman, same pacman things but custom
 
 ## How to use?
 
