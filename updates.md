@@ -9,6 +9,9 @@
 > added kitty configs from beamyyl
 
 ## 1.3 System info branding on KDE
-> Self-explanatory 
+> Self-explanatory
+
+## 1.4 Tree Wrapper Script
+> more on: https://github.com/realv1sta/visnux/wiki/tree 
 
 more updates soon
