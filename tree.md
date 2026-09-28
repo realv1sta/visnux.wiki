@@ -1,4 +1,4 @@
-# Tree Package Manager
+# Tree Wrapper Script
 
 ## What is it?
 
