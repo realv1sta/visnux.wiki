@@ -12,6 +12,16 @@
 > Self-explanatory
 
 ## 1.4 Tree Wrapper Script
-> more on: https://github.com/realv1sta/visnux/wiki/tree 
+> more on: https://github.com/realv1sta/visnux/wiki/tree
+
+## 1.5 Grub MBR Live ISO Customization
+> Changed the GRUB customization on MBR (live iso)
+
+## 1.6 Changed systemd-boot on GPT to GRUB
+> Self-explanatory
+
+## 1.7 Visnux Logo on Fastfetch on the Live iso
+> Self-explanatory
+
 
 more updates soon
