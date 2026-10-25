@@ -26,7 +26,7 @@ how to install Visnux Linux Properly!
 
 Visnux Linux is a arch/artix mix including init freedom as: systemd/openrc/runit.
 
-Previous versions had the tree logo, now its the tux penguin logo.
+It has the tree logo (of course)
 
 Installation is pretty simple so lets get into it!
 
