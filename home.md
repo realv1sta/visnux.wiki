@@ -20,7 +20,7 @@ how to install Visnux Linux Properly!
 
 > 2.4 CD'ing into the repository and running the installer
 
-> 3.0 Conclusions
+3.0 Conclusions
 
 ## 1.0 What is Visnux Linux?
 
