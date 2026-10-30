@@ -23,5 +23,8 @@
 ## 1.7 Visnux Logo on Fastfetch on the Live iso
 > Self-explanatory
 
+## 1.8 dinit to init freedom and third party repos.
+> finally dinit support to the init freedom!
+
 
 more updates soon
