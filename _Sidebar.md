@@ -24,7 +24,7 @@
 
 ***
 
-* [Bootloader]()
+* [Bootloader](https://github.com/realv1sta/visnux/wiki/Bootloader)
 * [Musl]()
 * [Auto-configuring audio]()
 * [Choosing your drivers]()
