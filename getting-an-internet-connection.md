@@ -19,6 +19,6 @@ Seeing that, we will run `station <device> scan` and `station <device> get-netwo
 Now, we see the network lists and we need to connect to a certain network.
 
 The final step is connecting to the network, to do that, we will again run `station wlan0 connect <Your-SSID>` and it will give out a prompt
-saying 'Passphrase:' and you need to type the password to connect to the Wi-Fi
+saying **'Passphrase:'** and you need to type the password to connect to the Wi-Fi
 
 Congratulations, you connected to the wifi. Go on to the next step!
