@@ -5,6 +5,6 @@
 
 ***
 
-* [Introduction!](url)
+* [Introduction!](https://github.com/realv1sta/visnux/wiki)
 * [Steps](url)
 * [FAQ](url)
