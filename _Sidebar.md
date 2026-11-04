@@ -1,7 +1,7 @@
 
 <img width="300" height="179" alt="visnux_banner (1)" src="https://github.com/user-attachments/assets/15f2d518-3336-43eb-a795-5fbd16b5af5b" />
 
-### Introduction!
+### Introduction! 🌳
 
 ***
 
@@ -9,7 +9,7 @@
 * [Steps]()
 * [FAQ](https://github.com/realv1sta/visnux/wiki/FAQ)
 
-### Installing Visnux!
+### Installing Visnux! 🌳
 
 ***
 
@@ -20,7 +20,7 @@
 * [Entering the cloned repo]()
 * [Running the installer]()
 
-### Upcoming Updates
+### Upcoming Updates! 🌳
 
 ***
 
