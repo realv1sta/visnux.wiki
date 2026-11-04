@@ -6,7 +6,7 @@
 ***
 
 * [Introduction!](https://github.com/realv1sta/visnux/wiki)
-* [Steps]()
+* [Steps](https://github.com/realv1sta/visnux/wiki/steps)
 * [FAQ](https://github.com/realv1sta/visnux/wiki/FAQ)
 
 ### Installing Visnux! 🌳
