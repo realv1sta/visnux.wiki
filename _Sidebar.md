@@ -13,7 +13,7 @@
 
 ***
 
-* [Booting into the iso]()
+* [Booting into the iso](https://github.com/realv1sta/visnux/wiki/Booting-into-the-iso)
 * [Getting an internet connection]()
 * [Cloning the repo]()
 * [Partitioning]()
