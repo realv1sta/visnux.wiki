@@ -22,3 +22,5 @@ The final step is connecting to the network, to do that, we will again run `stat
 saying **'Passphrase:'** and you need to type the password to connect to the Wi-Fi
 
 Congratulations, you connected to the wifi. Go on to the next step!
+
+[<---Previous](https://github.com/realv1sta/visnux/wiki/Booting-into-the-iso)|[Next--->](https://github.com/realv1sta/visnux/wiki/cloning-the-repo)
