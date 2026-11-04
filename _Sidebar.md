@@ -8,3 +8,22 @@
 * [Introduction!](https://github.com/realv1sta/visnux/wiki)
 * [Steps]()
 * [FAQ](https://github.com/realv1sta/visnux/wiki/FAQ)
+
+### Installing Visnux!
+
+***
+
+* [Booting into the iso]()
+* [Getting an internet connection]()
+* [Cloning the repo]()
+* [Partitioning]()
+* [Entering the cloned repo]()
+* [Running the installer]()
+
+### Upcoming Updates
+
+***
+
+* [Bootloader]()
+* [Musl]()
+* [Auto-configuring audio]()
