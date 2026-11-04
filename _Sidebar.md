@@ -18,7 +18,7 @@
 * [Cloning the repo](https://github.com/realv1sta/visnux/wiki/cloning-the-repo)
 * [Partitioning](https://github.com/realv1sta/visnux/wiki/Partitioning)
 * [Entering the cloned repo](https://github.com/realv1sta/visnux/wiki/Entering-the-cloned-repo)
-* [Running the installer]()
+* [Running the installer](https://github.com/realv1sta/visnux/wiki/Running-the-installer)
 
 ### Upcoming Updates! 🌳
 
