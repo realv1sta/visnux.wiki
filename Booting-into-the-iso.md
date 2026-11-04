@@ -21,3 +21,5 @@ I recommend using: Ventoy, BalenaEtcher for flashing your usb
 Now we are finally booting into the iso, plug the Visnux USB in your computer and boot into bios using the following keys: F11, F2, F1, DEL, ESC. And find a section called "Boot order" (or whatever its called) and make your usb boot first in the boot order.
 
 After doing so, press F10 to save changes and you will boot into the live iso!
+
+[Next--->](https://github.com/realv1sta/visnux/wiki/getting-an-internet-connection)
