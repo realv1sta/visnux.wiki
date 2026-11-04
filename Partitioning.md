@@ -52,6 +52,8 @@ Then we will mount them, by running `mount /dev/<your-disk> /mnt`
 
 Congratulations, **you partitioned** (Legacy only, you can move on to the next step)
 
+[<---Previous](https://github.com/realv1sta/visnux/wiki/cloning-the-repo)|[Next--->](https://github.com/realv1sta/visnux/wiki/Entering-the-cloned-repo)
+
 ### UEFI Partitioning 🌳
 
 To partition in UEFI, it has some extra steps, instead of making a partition bootable, we need an EFI partition, doubling the work.
@@ -107,3 +109,5 @@ And for your efi partition, we will run `mount /dev/<your-efi-partition> /mnt/bo
 <img width="450" height="54" alt="image" src="https://github.com/user-attachments/assets/4c197aec-818b-475d-9fa9-2c4abe09be65" />
 
 And congratulations, you **ACTUALLY did partitioning**
+
+[<---Previous](https://github.com/realv1sta/visnux/wiki/cloning-the-repo)|[Next--->](https://github.com/realv1sta/visnux/wiki/Entering-the-cloned-repo)
