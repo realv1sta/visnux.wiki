@@ -1,6 +1,10 @@
-# Frequently Asked Questions [FAQ]
+# Frequently Asked Questions [FAQ] 🌳
 
-These are the most asked questions in the Visnux community, lets see what they are!
+### These are the most asked questions in the Visnux community, lets see what they are!
+
+
+***
+
 
 ### Why did you choose the tree as the logo?
 
