@@ -17,7 +17,7 @@
 * [Getting an internet connection](https://github.com/realv1sta/visnux/wiki/getting-an-internet-connection)
 * [Cloning the repo](https://github.com/realv1sta/visnux/wiki/cloning-the-repo)
 * [Partitioning](https://github.com/realv1sta/visnux/wiki/Partitioning)
-* [Entering the cloned repo]()
+* [Entering the cloned repo](https://github.com/realv1sta/visnux/wiki/Entering-the-cloned-repo)
 * [Running the installer]()
 
 ### Upcoming Updates! 🌳
