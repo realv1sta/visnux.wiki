@@ -16,3 +16,5 @@ after running `./visnuxinstall.sh` you will see this:
 <img width="700" height="405" alt="image" src="https://github.com/user-attachments/assets/dedd03b5-b3ba-4ff7-b4eb-abf0bde4084f" />
 
 And congratulations, **you have done the tutorial!**
+
+[<-- Previous](https://github.com/realv1sta/visnux/wiki/Entering-the-cloned-repo)
