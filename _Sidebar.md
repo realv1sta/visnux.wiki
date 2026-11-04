@@ -27,3 +27,4 @@
 * [Bootloader]()
 * [Musl]()
 * [Auto-configuring audio]()
+* [Choosing your drivers]()
