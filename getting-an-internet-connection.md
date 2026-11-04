@@ -2,7 +2,7 @@
 
 If you didn't read the header properly this is only for a Wi-Fi users only, if you got an ethernet cable, congratulations you already have wifi and you can skip this section.
 
-### First step: iwctl
+### Iwctl
 
 When you are in the live iso, you need to have an internet connection for doing stuff, and this is where iwctl comes in.
 
