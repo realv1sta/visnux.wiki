@@ -13,6 +13,10 @@
 * [Steps](https://github.com/realv1sta/visnux/wiki/steps)
 * [FAQ](https://github.com/realv1sta/visnux/wiki/FAQ)
 
+
+***
+
+
 ### Installing Visnux! 🌳
 
 ***
@@ -23,6 +27,10 @@
 * [Partitioning](https://github.com/realv1sta/visnux/wiki/Partitioning)
 * [Entering the cloned repo](https://github.com/realv1sta/visnux/wiki/Entering-the-cloned-repo)
 * [Running the installer](https://github.com/realv1sta/visnux/wiki/Running-the-installer)
+
+
+***
+
 
 ### Upcoming Updates! 🌳
 
