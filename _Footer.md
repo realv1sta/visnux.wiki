@@ -1,1 +1,1 @@
-<img width="1920" height="1080" alt="visnux_footer" src="https://github.com/user-attachments/assets/edbab989-611e-4f44-8cdc-ea6d1833d39a" />
+<img width="500" height="281" alt="visnux_footer (1)" src="https://github.com/user-attachments/assets/322bc349-f396-44a2-805d-4cf0af96b80b" />
