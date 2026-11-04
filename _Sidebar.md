@@ -14,7 +14,7 @@
 ***
 
 * [Booting into the iso](https://github.com/realv1sta/visnux/wiki/Booting-into-the-iso)
-* [Getting an internet connection]()
+* [Getting an internet connection](https://github.com/realv1sta/visnux/wiki/getting-an-internet-connection)
 * [Cloning the repo]()
 * [Partitioning]()
 * [Entering the cloned repo]()
