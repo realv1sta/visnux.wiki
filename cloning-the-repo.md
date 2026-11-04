@@ -10,3 +10,4 @@ To clone the github repository, just type this simple command:
 
 And congratulations, you are very close to running **the installer.**
 
+[<---Previous](https://github.com/realv1sta/visnux/wiki/getting-an-internet-connection)|[Next--->](https://github.com/realv1sta/visnux/wiki/Partitioning)
