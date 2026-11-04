@@ -9,3 +9,5 @@ Its logo is a tree (probably noticed from the emojis or images.)
 Its init-freedom includes: systemd/openrc/runit/dinit and its more stable than artix (based on alot of people)
 
 For the installation guide, go to the sidebar.
+
+<img width="910" height="500" alt="visnux_footer (1)" src="https://github.com/user-attachments/assets/64422c9a-b947-40bb-8e79-e6b57bec6b18" />
