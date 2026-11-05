@@ -2,7 +2,7 @@
 
 ### Hello and welcome to the official Visnux Wiki! 🌳
 
-Visnux Linux is a arch-based distro that has init freedom and an easy install, Visnux is known for being light-weight using little resources while still being fast, the iso is **1.3GB**, less than arch itself. (If you want minimum system specs for visnux, go to the sidebar.) 
+Visnux Linux is an arch-based distro that has init freedom and an easy install, Visnux is known for being light-weight using little resources while still being fast, the iso is **1.3GB**, less than arch itself. (If you want minimum system specs for visnux, go to the sidebar.) 
 
 Its logo is a tree (probably noticed from the emojis or images.)
 
