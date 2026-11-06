@@ -12,6 +12,7 @@
 * [Introduction!](https://github.com/realv1sta/visnux/wiki)
 * [Steps](https://github.com/realv1sta/visnux/wiki/steps)
 * [FAQ](https://github.com/realv1sta/visnux/wiki/FAQ)
+* [Updates](https://github.com/realv1sta/visnux/wiki/updates)
 * [System Requirements](https://github.com/realv1sta/visnux/wiki/System-Requirements)
 
 
