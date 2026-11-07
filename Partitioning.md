@@ -104,9 +104,9 @@ And for your efi partition, you need to run `mkfs.fat -F32 /dev/<your-efi-partit
 After doing that, we will mount them
 
 For the root partition, we will run `mount /dev/<your-root-partition> /mnt`
-And for your efi partition, we will run `mount /dev/<your-efi-partition> /mnt/boot/efi --mkdir`
+And for your efi partition, we will run `mount /dev/<your-efi-partition> /mnt/boot --mkdir`
 
-<img width="450" height="54" alt="image" src="https://github.com/user-attachments/assets/4c197aec-818b-475d-9fa9-2c4abe09be65" />
+<img width="408" height="51" alt="image" src="https://github.com/user-attachments/assets/f96bf6fc-9212-47e1-8f70-f8dfee95022d" />
 
 And congratulations, you **ACTUALLY did partitioning**
 
